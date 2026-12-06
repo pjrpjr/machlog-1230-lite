@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TIASafetyExport>
+  <ControllerId>PLC-01-SIEMENS</ControllerId>
+  <CollectiveFSignature>0xA4F9C21B</CollectiveFSignature>
+  <SafetyProgramVersion>V19.0.2</SafetyProgramVersion>
+  <FirmwareArtifact name="s7_1516f_v3.1.bin" sha256="1111111111111111111111111111111111111111111111111111111111111111"/>
+  <SafetyParameters>
+    <Param name="estop_stop_category" value="0"/>
+    <Param name="sls_max_speed_mm_s" value="250"/>
+    <Param name="guard_interlock_bypass" value="DISABLED"/>
+    <Param name="sto_reaction_ms" value="12"/>
+  </SafetyParameters>
+</TIASafetyExport>

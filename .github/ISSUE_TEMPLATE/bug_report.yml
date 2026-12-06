@@ -1,0 +1,32 @@
+name: Bug Report
+description: Report a bug in vendor PLC export parsing, Art. 18 diff logic, or SBOM/OpenVEX triage
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the unexpected parsing error, diff classification, or CVE triage verdict.
+    validations:
+      required: true
+  - type: dropdown
+    id: vendor
+    attributes:
+      label: Safety PLC / SBOM Format
+      options:
+        - Siemens TIA Portal Safety XML
+        - Beckhoff TwinSAFE XML
+        - Pilz PNOZmulti XML
+        - Rockwell GuardLogix L5X
+        - CODESYS / ROS2 JSON
+        - CycloneDX / SPDX / OpenVEX
+    validations:
+      required: false
+  - type: textarea
+    id: repro
+    attributes:
+      label: Sanitized Reproduction
+      description: Paste sanitized XML/JSON snippet and exact CLI command.
+    validations:
+      required: true

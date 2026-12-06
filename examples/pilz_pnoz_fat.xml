@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PNOZmultiExport>
+  <DeviceId>SAF-03-PILZ</DeviceId>
+  <ProjectChecksum>0x99BD310F</ProjectChecksum>
+  <FirmwareVersion>11.3</FirmwareVersion>
+  <SafetyIO>
+    <Param name="sil_level" value="SIL3_PLe"/>
+    <Param name="two_hand_sync_ms" value="500"/>
+  </SafetyIO>
+</PNOZmultiExport>

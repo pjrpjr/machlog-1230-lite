@@ -1,0 +1,61 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Run standalone unit tests (fail on ResourceWarning)
+        run: python3 -W error::ResourceWarning -m unittest test_standalone.py -v
+
+      - name: Smoke test PASS Multi-Brand SAT + CRA + EAR (expect exit 0)
+        run: |
+          python3 machlog_1230_lite.py \
+            --package examples/line_pass_sat_ear.json \
+            --export examples/siemens_tia_fat.xml \
+            --export examples/beckhoff_twinsafe_fat.xml \
+            --export examples/pilz_pnoz_fat.xml \
+            --baseline examples/fat_baseline_snapshot.json \
+            --sbom examples/sbom_cyclonedx_1_6.json \
+            --vex examples/vex_openvex_clean.json \
+            --format json > /tmp/pass_mach.json
+          python3 -c 'import json; d=json.load(open("/tmp/pass_mach.json")); assert d["release_pass"] is True and d["diff"]["baseline_diff_status"]=="IDENTICAL"'
+
+      - name: Smoke test FAIL Art. 18 unauthorized PLC modification (expect fail-closed exit 2)
+        run: |
+          set +e
+          python3 machlog_1230_lite.py \
+            --package examples/line_pass_sat_ear.json \
+            --export examples/siemens_tia_art18_tampered.xml \
+            --export examples/beckhoff_twinsafe_fat.xml \
+            --export examples/pilz_pnoz_fat.xml \
+            --baseline examples/fat_baseline_snapshot.json \
+            --sbom examples/sbom_cyclonedx_1_6.json \
+            --vex examples/vex_openvex_clean.json \
+            --format json > /tmp/fail_art18.json
+          rc=$?
+          set -e
+          test "$rc" -eq 2
+          python3 -c 'import json; d=json.load(open("/tmp/fail_art18.json")); assert d["verdict"]=="ART18_LIABILITY_SHIFT_HOLD" and d["diff"]["art18_triggered"] is True'

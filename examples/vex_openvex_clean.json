@@ -1,0 +1,17 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "author": "FlexPack Robotics PSIRT",
+  "statements": [
+    {
+      "vulnerability": {"name": "CVE-2026-10001"},
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "OPC-UA TLS listener disabled on isolated safety VLAN"
+    },
+    {
+      "vulnerability": {"name": "CVE-2026-10002"},
+      "status": "fixed",
+      "action_statement": "Patched in vendor firmware build 3.0.15-sec2"
+    }
+  ]
+}

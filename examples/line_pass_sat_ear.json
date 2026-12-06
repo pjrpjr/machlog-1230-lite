@@ -1,0 +1,30 @@
+{
+  "machine_or_line_sn": "EU-PACKLINE-2027-042",
+  "model_rev": "FLEXPACK-RX9-R3",
+  "stage": "SITE_SAT",
+  "annex_iv_docs": {
+    "general_description_sha256": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+    "risk_assessment_iso12100_sha256": "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2",
+    "essential_hsr_checklist_sha256": "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3",
+    "safety_control_arch_iso13849_sha256": "d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4",
+    "fat_sat_test_report_sha256": "e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5",
+    "digital_instructions_sha256": "f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6",
+    "eu_doc_draft_sha256": "1234567890abcdef1234567890abcdef1234567890abcdef1234567890abcdef"
+  },
+  "annex_vii_cra_docs": {
+    "cra_cyber_risk_assessment_sha256": "7777777777777777777777777777777777777777777777777777777777777777",
+    "vuln_handling_policy_sha256": "8888888888888888888888888888888888888888888888888888888888888888",
+    "secure_update_spec_sha256": "9999999999999999999999999999999999999999999999999999999999999999",
+    "coordinated_disclosure_contact": "psirt@flexpack-robotics.example",
+    "security_support_period_months": 60
+  },
+  "ear_profile": {
+    "non_eu_manufacturer": "Shenzhen Precision Mechatronics Co., Ltd.",
+    "origin_country": "CN",
+    "ear_legal_name": "RheinCert Authorised Representative GmbH",
+    "ear_eu_address": "Friedrichstrasse 114, 10117 Berlin, Germany",
+    "ear_eori": "DE9948271630001",
+    "ear_mandate_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "hs_cn_code": "8422.40.00"
+  }
+}

@@ -1,0 +1,19 @@
+name: Vendor Export / Regulatory Feature Request
+description: Request a new PLC safety export parser or EU 2023/1230 / EU CRA 2024/2847 rule
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Requested PLC Vendor or Statutory Check
+      description: Specify the PLC safety export format (e.g. ABB Pluto, Omron NX-SL, FANUC DCS) or Annex IV / CRA Annex VII requirement.
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Anonymized Sample Export (Optional)
+      description: Paste a small redacted XML/JSON export sample to accelerate parser support.
+    validations:
+      required: false

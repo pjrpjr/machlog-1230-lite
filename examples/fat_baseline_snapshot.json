@@ -1,0 +1,56 @@
+{
+  "firmware_artifact_count": 5,
+  "firmware_artifacts_merkle_root": "1566f60a0bd7910aa1e003f65a49a079eae670dddeac515cceffe018350c6424",
+  "param_tree": {
+    "PLC-01-SIEMENS": {
+      "official_sig": "0xA4F9C21B",
+      "params": {
+        "estop_stop_category": "0",
+        "guard_interlock_bypass": "DISABLED",
+        "sls_max_speed_mm_s": "250",
+        "sto_reaction_ms": "12"
+      },
+      "program_version": "V19.0.2",
+      "vendor": "siemens_tia"
+    },
+    "SAF-02-TWINSAFE": {
+      "official_sig": "0x7C1288E1",
+      "params": {
+        "light_curtain_muting_max_s": "4",
+        "safe_torque_off_redundancy": "DUAL_CHANNEL"
+      },
+      "program_version": "4.2.1",
+      "vendor": "beckhoff_twinsafe"
+    },
+    "SAF-03-PILZ": {
+      "official_sig": "0x99BD310F",
+      "params": {
+        "sil_level": "SIL3_PLe",
+        "two_hand_sync_ms": "500"
+      },
+      "program_version": "11.3",
+      "vendor": "pilz_pnoz"
+    }
+  },
+  "param_tree_sha256": "88c2e5abf7584755d6f0e1f22e495e40eae0c5e3c10af4e8dcbd312f2fc172df",
+  "vendor_safety_signatures": [
+    {
+      "ctrl_id": "PLC-01-SIEMENS",
+      "export_sha256": "154eb5578a58eb613eb4c39b5ae8f1666ed95bf8b45703d94902343798219bef",
+      "official_sig": "0xA4F9C21B",
+      "vendor": "siemens_tia"
+    },
+    {
+      "ctrl_id": "SAF-02-TWINSAFE",
+      "export_sha256": "1a46a8df8912389c2c5b9a251e77dacca0064698ff395d669bb0fca52ae950e2",
+      "official_sig": "0x7C1288E1",
+      "vendor": "beckhoff_twinsafe"
+    },
+    {
+      "ctrl_id": "SAF-03-PILZ",
+      "export_sha256": "e6e5937cd1f455607a5cdc0747d3466d6e8c32014a3d3718041c232aa7776c23",
+      "official_sig": "0x99BD310F",
+      "vendor": "pilz_pnoz"
+    }
+  ]
+}

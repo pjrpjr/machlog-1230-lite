@@ -1,0 +1,27 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "components": [
+    {"name": "openssl", "version": "3.0.15", "bom-ref": "pkg:generic/openssl@3.0.15"},
+    {"name": "opcua-stack", "version": "1.4.2", "bom-ref": "pkg:generic/opcua-stack@1.4.2"},
+    {"name": "busybox", "version": "1.36.1", "bom-ref": "pkg:generic/busybox@1.36.1"}
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2026-10001",
+      "ratings": [{"severity": "CRITICAL", "score": 9.8}],
+      "affects": [{"ref": "pkg:generic/opcua-stack@1.4.2"}]
+    },
+    {
+      "id": "CVE-2026-10002",
+      "ratings": [{"severity": "HIGH", "score": 7.5}],
+      "affects": [{"ref": "pkg:generic/openssl@3.0.15"}]
+    },
+    {
+      "id": "CVE-2026-10003",
+      "ratings": [{"severity": "MEDIUM", "score": 5.3}],
+      "affects": [{"ref": "pkg:generic/busybox@1.36.1"}]
+    }
+  ]
+}

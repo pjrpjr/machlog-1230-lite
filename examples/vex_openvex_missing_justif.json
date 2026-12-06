@@ -1,0 +1,15 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "author": "FlexPack Robotics PSIRT",
+  "statements": [
+    {
+      "vulnerability": {"name": "CVE-2026-10001"},
+      "status": "not_affected",
+      "justification": ""
+    },
+    {
+      "vulnerability": {"name": "CVE-2026-10002"},
+      "status": "affected"
+    }
+  ]
+}

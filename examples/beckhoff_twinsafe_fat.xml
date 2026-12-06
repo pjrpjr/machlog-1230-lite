@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TwinSAFEProject>
+  <TargetSystem>SAF-02-TWINSAFE</TargetSystem>
+  <ProjectCRC>0x7C1288E1</ProjectCRC>
+  <ProjectVersion>4.2.1</ProjectVersion>
+  <Firmware name="el6910_fw1.8.bin" sha256="2222222222222222222222222222222222222222222222222222222222222222"/>
+  <Parameters>
+    <Param name="light_curtain_muting_max_s" value="4"/>
+    <Param name="safe_torque_off_redundancy" value="DUAL_CHANNEL"/>
+  </Parameters>
+</TwinSAFEProject>
